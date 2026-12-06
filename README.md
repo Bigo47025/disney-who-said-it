@@ -86,4 +86,4 @@ The game uses the same [`data/quotes.json`](data/quotes.json) as the [Disney Quo
 
 Released under the [MIT License](LICENSE).
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
